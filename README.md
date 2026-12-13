@@ -26,6 +26,6 @@
   <img src="https://skillicons.dev/icons?i=html,css,js,react,nodejs,php,python,mysql,figma&theme=dark" />
 </p>
 
-<p align="center"><i>Open to freelance projects</i></p>
+<p align="center"><b>Open to work: full-time, work-study & freelance</b></p>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:7F5AF0,100:2CB67D&height=80&section=footer" />
