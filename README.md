@@ -14,9 +14,10 @@
 
 <table align="center">
 <tr>
-<td width="33%" align="center"><img src="https://img.shields.io/badge/-Web-7F5AF0?style=flat-square" /><br/><sub>Web apps, from the interface to the API</sub></td>
-<td width="33%" align="center"><img src="https://img.shields.io/badge/-Mobile-0A66C2?style=flat-square" /><br/><sub>Mobile apps, from design to release</sub></td>
-<td width="33%" align="center"><img src="https://img.shields.io/badge/-Product-2CB67D?style=flat-square" /><br/><sub>Product Owner / Scrum at L'Atelier de La Plateforme</sub></td>
+<td width="25%" align="center"><img src="https://img.shields.io/badge/-Web-7F5AF0?style=flat-square" /><br/><sub>Web apps, from the interface to the API</sub></td>
+<td width="25%" align="center"><img src="https://img.shields.io/badge/-Mobile-0A66C2?style=flat-square" /><br/><sub>Mobile apps, from design to release</sub></td>
+<td width="25%" align="center"><img src="https://img.shields.io/badge/-Product-2CB67D?style=flat-square" /><br/><sub>Product Owner / Scrum at L'Atelier de La Plateforme</sub></td>
+<td width="25%" align="center"><img src="https://img.shields.io/badge/-Training-F2994A?style=flat-square" /><br/><sub>Trainer &amp; jury member for the CDPI program at La Plateforme</sub></td>
 </tr>
 </table>
 
