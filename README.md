@@ -46,8 +46,4 @@ const anne = {
   <img src="https://streak-stats.demolab.com?user=anne-gaelle-bernard&theme=tokyonight&hide_border=true" />
 </p>
 
-<p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=anne-gaelle-bernard&theme=tokyo-night&hide_border=true&area=true" />
-</p>
-
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:7F5AF0,50:6C63FF,100:2CB67D&height=100&section=footer" />
