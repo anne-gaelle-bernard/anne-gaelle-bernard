@@ -1,17 +1,19 @@
- <h1><p align="center" <h1>  Hi there 👋 I'm Anne-Gaëlle</p> </h1> 
+# Hi, I'm Anne-Gaëlle 👋
 
-<img style="display: block;-webkit-user-select: none;margin: auto;cursor: zoom-in;background-color: hsl(0, 0%, 90%);" src="https://user-images.githubusercontent.com/74038190/221352995-5ac18bdf-1a19-4f99-bbb6-77559b220470.gif" width="1000" height="300">
+Web developer & Product Owner based in **Marseille** 🇫🇷
+Currently in a work-study program in computer science at **La Plateforme_** while working as project coordinator / PO at **L'Atelier de La Plateforme**.
 
- <h1><p align="center" <h1>  About me </p> </h1> 
-I'm a passionate futur web developer with a keen eye for detail and a love for creating elegant, user-friendly digital experiences. My journey in technology is driven by curiosity and a continuous desire to learn and grow. I specialize in crafting responsive, efficient web solutions that not only look great but also deliver exceptional performance.
+- 🛠️ I build responsive, user-friendly web apps — from front-end to API integrations
+- 📋 I run projects in Scrum: backlog, client needs, delivery
+- 🌱 Currently learning: mobile development
+- 💼 Open to freelance work (web dev, HTML/CSS & computer courses)
 
+## Tech stack
 
+[![Stack](https://skillicons.dev/icons?i=html,css,js,react,nodejs,express,php,python,mysql,git,figma)](https://skillicons.dev)
 
-<h3><p align="center" <h1>  Find me around the web 🌎: </p> </h3> 
- <h3><p align="center" 
+## Contact
 
-
-✍🏾Send me a email at bernarsanne@gmail.com
-
-<h3><p align="center" <h1> 💼Linkedin :https://www.linkedin.com/public-profile/settings?trk=d_flagship3_profile_self_view_public_profile <h3> </p>  
-
+[![Portfolio](https://img.shields.io/badge/Portfolio-000?style=for-the-badge&logo=githubpages&logoColor=white)](https://anne-gaelle-bernard.github.io/Anne-Gaelle-Bernard-Portfolio/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/bernard-anne-gaelle-096381274)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:bernarsanne@gmail.com)
