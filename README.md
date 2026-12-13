@@ -1,31 +1,74 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:7F5AF0,100:2CB67D&height=190&section=header&text=Anne-Gaelle%20Bernard&fontSize=42&fontColor=ffffff&fontAlignY=35&desc=Web%20and%20App%20Developer%20-%20Product%20Owner&descAlignY=57&descSize=18" />
-
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=7F5AF0&center=true&vCenter=true&width=500&lines=I+build+web+%26+mobile+apps;Product+Owner+%2F+Scrum;Based+in+Marseille" />
+<img src="./assets/banner.svg" alt="Banner" width="100%">
 </p>
 
+<img src="./assets/about.svg" alt="About me" width="100%">
+
+<b>
+I'm Anne-Gaëlle, a web and app developer based in Marseille. What I do:
+<ul>
+<li><b>Web development:</b> responsive web apps, from the interface to the API (React, Node.js, Express, PHP)</li>
+<li><b>Mobile development:</b> mobile apps, from design to release</li>
+<li><b>Product ownership:</b> Scrum, backlog, client needs and delivery at L'Atelier de La Plateforme</li>
+</ul>
+I'm also studying computer science at La Plateforme_, and I love turning ideas into real products.
+</b>
+
+<br/>
+
+<table>
+<tr>
+<td width="50%" valign="top" align="center">
+<img src="./assets/focus.svg" alt="Current focus" width="100%">
+<ul>
+<li>Building mobile apps</li>
+<li>Integrating APIs into web platforms</li>
+<li>Leading projects in Scrum</li>
+</ul>
+</td>
+<td width="50%" valign="top" align="center">
+<img src="./assets/collab.svg" alt="Let's work" width="100%">
+<p>
+Open to freelance web and mobile projects, and coding courses.<br>
+<b>Let's build something together!</b>
+</p>
+</td>
+</tr>
+</table>
+
+<br/>
+
+<img src="./assets/stack.svg" alt="Tech stack" width="100%">
+
 <p align="center">
-  <a href="https://anne-gaelle-bernard.github.io/Anne-gaelle-Bernard-Portfolio/"><img src="https://img.shields.io/badge/Portfolio-7F5AF0?style=for-the-badge&logo=githubpages&logoColor=white" /></a>
-  <a href="https://www.linkedin.com/in/bernard-anne-gaelle-096381274"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="mailto:bernarsanne@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+<img src="https://img.shields.io/badge/HTML5-0b0f2a?style=for-the-badge&logo=html5&logoColor=E34F26" />
+<img src="https://img.shields.io/badge/CSS3-0b0f2a?style=for-the-badge&logo=css3&logoColor=1572B6" />
+<img src="https://img.shields.io/badge/JavaScript-0b0f2a?style=for-the-badge&logo=javascript&logoColor=F7DF1E" />
+<img src="https://img.shields.io/badge/React-0b0f2a?style=for-the-badge&logo=react&logoColor=61DAFB" />
+<img src="https://img.shields.io/badge/Node.js-0b0f2a?style=for-the-badge&logo=nodedotjs&logoColor=5FA04E" />
+<img src="https://img.shields.io/badge/Express-0b0f2a?style=for-the-badge&logo=express&logoColor=white" />
+<img src="https://img.shields.io/badge/PHP-0b0f2a?style=for-the-badge&logo=php&logoColor=777BB4" />
+<img src="https://img.shields.io/badge/Python-0b0f2a?style=for-the-badge&logo=python&logoColor=3776AB" />
+<img src="https://img.shields.io/badge/MySQL-0b0f2a?style=for-the-badge&logo=mysql&logoColor=4479A1" />
+<img src="https://img.shields.io/badge/Git-0b0f2a?style=for-the-badge&logo=git&logoColor=F05032" />
+<img src="https://img.shields.io/badge/Figma-0b0f2a?style=for-the-badge&logo=figma&logoColor=F24E1E" />
 </p>
 
-<h3 align="center">About me</h3>
+<br/>
+
+<img src="./assets/connect.svg" alt="Connect" width="100%">
+
 <p align="center">
-  I'm a web and app developer based in Marseille. I build responsive web apps and mobile apps, from the interface to the API.<br/>
-  I also work as Product Owner / Scrum at L'Atelier de La Plateforme, while studying computer science at La Plateforme_.<br/>
-  Open to freelance projects.
+<a href="https://anne-gaelle-bernard.github.io/Anne-gaelle-Bernard-Portfolio/"><img src="https://img.shields.io/badge/Portfolio-b967ff?style=for-the-badge&logo=githubpages&logoColor=white" /></a>
+<a href="https://www.linkedin.com/in/bernard-anne-gaelle-096381274"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="mailto:bernarsanne@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 </p>
 
-<h3 align="center">Tech stack</h3>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,react,nodejs,express,php,python,mysql,git,figma&theme=dark" />
-</p>
+<br/>
 
-<h3 align="center">GitHub stats</h3>
-<p align="center">
-  <img height="150" src="https://github-readme-stats.vercel.app/api?username=anne-gaelle-bernard&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-  <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=anne-gaelle-bernard&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
+<img src="./assets/stats.svg" alt="GitHub stats" width="100%">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:7F5AF0,100:2CB67D&height=90&section=footer" />
+<p align="center">
+<img height="160" src="https://github-readme-stats.vercel.app/api?username=anne-gaelle-bernard&show_icons=true&count_private=true&hide_border=true&theme=radical" />
+<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=anne-gaelle-bernard&layout=compact&hide_border=true&theme=radical" />
+</p>
