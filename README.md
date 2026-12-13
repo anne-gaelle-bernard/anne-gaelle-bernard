@@ -10,6 +10,13 @@
   <a href="mailto:bernarsanne@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 </p>
 
+<h3 align="center">About me</h3>
+<p align="center">
+  I'm a web and app developer based in Marseille. I build responsive web apps and mobile apps, from the interface to the API.<br/>
+  I also work as Product Owner / Scrum at L'Atelier de La Plateforme, while studying computer science at La Plateforme_.<br/>
+  Open to freelance projects.
+</p>
+
 <h3 align="center">Tech stack</h3>
 <p align="center">
   <img src="https://skillicons.dev/icons?i=html,css,js,react,nodejs,express,php,python,mysql,git,figma&theme=dark" />
