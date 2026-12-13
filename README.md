@@ -24,7 +24,7 @@
 <br/>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,tailwind,js,ts,react,nodejs,php,laravel,symfony,python,mysql,git,figma&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=html,css,tailwind,js,ts,react,nodejs,php,python,mysql,git,figma&theme=dark" />
 </p>
 
 <p align="center"><b>Open to work: full-time, work-study & freelance</b></p>
