@@ -12,7 +12,7 @@
 
 ## About me
 
-- **Web & app developer** — I build responsive web apps and mobile apps, from UI to API integrations
+- **Web & app developer**: I build responsive web apps and mobile apps, from UI to API integrations
 - **Product Owner / Scrum** at **L'Atelier de La Plateforme**
 - Work-study program in computer science at **La Plateforme_**
 - Open to freelance projects (web & mobile apps, courses)
