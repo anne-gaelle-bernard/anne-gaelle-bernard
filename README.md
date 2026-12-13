@@ -1,11 +1,11 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:7F5AF0,100:2CB67D&height=180&section=header&text=Anne-Gaelle%20Bernard&fontSize=40&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Web%20and%20App%20Developer%20-%20Product%20Owner&descAlignY=58&descSize=18" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:7F5AF0,100:2CB67D&height=170&section=header&text=Anne-Gaelle%20Bernard&fontSize=40&fontColor=ffffff&fontAlignY=35&desc=Web%20and%20App%20Developer%20-%20Product%20Owner&descAlignY=58&descSize=18" />
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=7F5AF0&center=true&vCenter=true&width=520&lines=Hi%2C+I'm+Anne-Ga%C3%ABlle;I+build+web+%26+mobile+apps;Product+Owner+%2F+Scrum;Based+in+Marseille" alt="Typing SVG" />
 </p>
 
 <p align="center">
-  <a href="https://anne-gaelle-bernard.github.io/Anne-Gaelle-Bernard-Portfolio/"><img src="https://img.shields.io/badge/Portfolio-7F5AF0?style=for-the-badge&logo=githubpages&logoColor=white" /></a>
+  <a href="https://anne-gaelle-bernard.github.io/Anne-gaelle-Bernard-Portfolio/"><img src="https://img.shields.io/badge/Portfolio-7F5AF0?style=for-the-badge&logo=githubpages&logoColor=white" /></a>
   <a href="https://www.linkedin.com/in/bernard-anne-gaelle-096381274"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   <a href="mailto:bernarsanne@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 </p>
